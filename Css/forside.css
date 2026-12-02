@@ -114,7 +114,7 @@ div {
     justify-self: center;
     align-items: center;
     grid-template-columns: 1fr 3fr;
-    ;
+    align-items: center;
 }
 .sendForespørsel{
     border-radius: 10px;
