@@ -7,10 +7,10 @@
     <link rel="stylesheet" href="Css/forside.css" />
   </head>
   <body>
-    <ul>
+    <ul class="navbar">
       <li class="vanessa"><a href="#Vanessa">Vanessa</a></li>
-      <li><a href="#Om">Om</a></li>
       <li><a href="#Kontakt">Kontakt</a></li>
+      <li><a href="#Om">Om</a></li>
     </ul>
 
     <h1>Fotograf for mennekser, steder og merkevarer</h1>
@@ -25,7 +25,7 @@
       <div class="annet2">6</div>
     </div>
 
-    <div class="omMeg">
+    <div id="Om" class="omMeg">
       <div class="bildet">bildet</div>
       <div class="tekst">
         <h4>Hei, Jeg heter Vanessa Riley</h4>
@@ -79,17 +79,22 @@
           <input type="date" id="ønsketDato" name="ønsketDato" />
 
           <label for="melding">Melding</label>
-          <input type="text" id="melding" name="melding" />
+          <textarea id="melding" name="melding"></textarea>
 
-          <label class="godkjenn"
-            >Jeg godtar at opplysningene lagres for å svare på henvendelsen.
-            <input type="checkbox" checked="checked" />
+          <label class="godkjenn" >
+            <input type="checkbox" checked="checked" /> Jeg godtar at opplysningene lagres for å svare på henvendelsen.
             <span class="checkmark"></span>
           </label>
 
           <button class="sendForespørsel">Send forespørsel</button>
         </form>
       </div>
+    </div>
+    <div id="Kontakt">
+        <ul>
+            <li class="kontakt"><a href="#Instagram">Instagram</a></li>
+            <li class="kontakt"><a href="e-post">E-post</a></li>
+        </ul>
     </div>
   </body>
 </html>
