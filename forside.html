@@ -8,7 +8,6 @@
     <script src="app.js" defer></script>
   </head>
   <body>
-
     <div class="intro">
         <h1 class="logo-header">
             <span class="logo">VANESSA </span>
@@ -17,7 +16,7 @@
     </div>
  
     <header id="navbar">
-        <h4>VANESSA RILEY</h4>
+      <a class="vanessa" href="#">VANESSA RILEY</a>
          <ul class="navbar">
             <li><a href="#Om">OM</a></li>
             <li><a href="#Gallery">GALLERY</a></li>
@@ -27,7 +26,7 @@
 
     <div class="bildeGaleri">
       <div class="bildet_1"> <img src="Images/elico_produkt.png" alt="Produktbilde av Elico"></div>
-      <div class="bildet_2"> <img src="Images/lofoten_fjell.jpg" alt="Bildet av fjellet i Lofoten"> </div>
+      <div class="bildet_2"> <img src="Images/mallorca.jpg" alt="Bildet av fjellet i Lofoten"> </div>
       <div class="bildet_3"> <img src="Images/eliseOlsen.jpg" alt="Konsertbildet av Elise Olsen"> </div>
       <div class="bildet_4"> <img src="Images/sommerfugl.jpeg" alt="Sommerfugl"> </div>
       <div class="bildet_5"> <img src="Images/a_fragrance.jpg" alt="Produktbildet a A fragrance"> </div>
@@ -38,29 +37,27 @@
       <div class="bildet">
         <img src=Images/portrettbilde_Vanessa.jpg alt="Portrettbildet av Vanessa Riley"></div>
       <div class="tekst">
-        <h1>Fotograf for mennekser, steder og merkevarer</h1>
-        <h4>Hei, Jeg heter Vanessa Riley</h4>
-        <p>Jeg er Co-Founder og fotograf for RileyMedia AS</p>
-        <hp>
-          Jeg fotograferer alt fra naturen til mennesker, arragnementer til
-          produkter.
-        </p>
-        <p>Jeg elsker å fange øyeblikker gjennom bilder</p>
-        <p>Utstyr:</p>
-        <p>Kamera: Canon EOS R8</p>
+        <h1>Hei, Jeg heter Vanessa Riley.</h1> <br>
+        <p>Jeg er medgründer og fotograf i RileyMedia AS. <br><br>    
+        <p>Reisen hit startet da jeg var liten og arvet et Polaroid Land Camera 1000 av bestemoren min. Det var noe av det kuleste jeg visste om, og jeg ble utrolig fascinert av kameraer generelt. Senere arvet jeg også et Canon-kamera av faren min, noe som gjorde meg enda mer interessert i fotografering. Jeg brukte fritiden min på å lære meg hvordan kamera fungerte, og brukte broren min som modell. Vi dro ut til flere forksjellige steder for å ta bilder, og etter hvert lærte jeg meg også bilderedigering.</p><br>
+        <p>I dag har jeg en liten kamerasamling hjemme - med alt fra instant-kameraer til analoge og digitale kameraer.</p><br>
+        <p>For meg handler fotografering om å skape minner og fange øyeblikk.</p><br>
+         <a href="https://www.rileymedia.no" class="rileymedia-btn" target="_blank">Besøk RileyMedia</a>
+
+       
       </div>
     </div>
 
     <div id="Gallery" class="flereBildeGalleri">
-      <div class="bildet_1"></div>
-      <div class="landskap1">2</div>
-      <div class="merkevare">3</div>
-      <div class="konsert">4</div>
-      <div class="annet">5</div>
-      <div class="annet2">6</div>
-      <div class="annet">5</div>
-      <div class="annet2">6</div>
-      <div class="annet2">6</div>
+      <div class="bildet_7"> <img src="Images/bryllup_1.jpg" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_8"> <img src="Images/mallorca_1.jpg" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_9"> <img src="Images/australia.JPG" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_10"> <img src="Images/bryllup_2.jpg" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_11"> <img src="Images/mallorca_2.jpg" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_12"> <img src="Images/sommerfugl_2.JPG" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_13"> <img src="Images/vinter.JPG" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_14"> <img src="Images/fjell.JPG" alt="Produktbilde av Elico"> </div>
+      <div class="bildet_15"> <img src="Images/lofoten.jpg" alt="Produktbilde av Elico"> </div>
     </div>
 
     <div id="Kontakt" class="booking">
@@ -92,10 +89,9 @@
           <label for="melding">Melding</label>
           <textarea id="melding" name="melding"></textarea>
 
-          <label class="godkjenn" >
-            <input type="checkbox" checked="checked" /> Jeg godtar at opplysningene lagres for å svare på henvendelsen.
-            <span class="checkmark"></span>
-          </label>
+          <br>
+          <input type="checkbox" id="godkjenn name=godkjenn"> Jeg godtar at opplysningene lagres for å svare på henvendelsen.
+          <label for="godkjenn"> </label>
 
           <button class="sendForespørsel">Send forespørsel</button>
         </form>

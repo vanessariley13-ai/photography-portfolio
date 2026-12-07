@@ -12,9 +12,12 @@ header{
     width: 100%;
     height: 80px;
 }
-header h4{
+header .vanessa{
     font-size:  1.6 rem;
     margin: 5px;
+    text-decoration: none;
+    color: #111111;
+    font-weight: 700;
 }
 
 /* Splash screeen*/
@@ -75,8 +78,7 @@ header{
     margin: 0;
     padding: 0;
     display: flex;
-    gap:10; 
-    
+    gap:10;   
 }
 
 #navbar{
@@ -162,8 +164,6 @@ ul li a {
 
 
 .bildet img {
-    background-color: rgb(248, 219, 219);
-    text-align: center;
     border-radius: 10px;
     width:100%;
     height: auto; 
@@ -172,9 +172,29 @@ ul li a {
 
 .tekst {
     background-color: white;
-    text-align: center;
+    text-align: left;
     width: 100%;
 }
+
+.rileymedia-btn {
+    display: inline-block;
+    background-color: #111111; 
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    margin-top: 12px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.rileymedia-btn:hover {
+    background-color: #333333;
+    transform: translateY(-2px); /* Gir en subtil og fin løfteeffekt ved hover */
+}
+
+
 .flereBildeGalleri {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -182,8 +202,50 @@ ul li a {
     background-color: #f3EEE6;
 
 }
+.bildet_7 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_8 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_9 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_10 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_11 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_12 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_13 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_14 img{
+    width:100%;
+    height: auto; 
+}
+.bildet_15 img{
+    width:100%;
+    height: auto; 
+}
+
+
+
+
+
+
 .booking{
-    background-color: rgb(232, 209, 209);
+    background-color: #c696b3;
     border-radius: 10px;
     padding: 24px; 
     display: grid;
